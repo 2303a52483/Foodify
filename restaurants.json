@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "name": "Pizza Hub",
+        "cuisine": "Italian",
+        "rating": 4.5,
+        "image": "https://source.unsplash.com/400x300/?pizza",
+        "menu": [
+            "Margherita",
+            "Pepperoni",
+            "Cheese Burst"
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Sushi World",
+        "cuisine": "Japanese",
+        "rating": 4.7,
+        "image": "https://source.unsplash.com/400x300/?sushi",
+        "menu": [
+            "Salmon Roll",
+            "Tuna Roll",
+            "Dragon Roll"
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Burger Corner",
+        "cuisine": "Fast Food",
+        "rating": 4.2,
+        "image": "https://source.unsplash.com/400x300/?burger",
+        "menu": [
+            "Cheese Burger",
+            "Veggie Burger",
+            "Bacon Burger"
+        ]
+    }
+]
